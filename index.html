@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fffdf8">
+    <meta name="description" content="Learn to read Japanese road signs with quick, friendly quizzes and UK sign comparisons.">
+    <title>Roadlingo — Japanese road signs made clear</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="main-navigation" aria-label="Main navigation">
+        <a class="brand" href="#home" data-view="home" aria-label="Roadlingo home">
+          <span class="brand-mark" aria-hidden="true">道</span>
+          <span>road<span class="brand-light">lingo</span></span>
+        </a>
+        <nav class="side-nav">
+          <a class="nav-link active" href="#home" data-view="home"><span class="nav-icon">⌂</span> Learn</a>
+          <a class="nav-link" href="#signs" data-view="signs"><span class="nav-icon">▦</span> Sign library</a>
+          <a class="nav-link" href="#progress" data-view="progress"><span class="nav-icon">◷</span> Your progress</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-note">
+            <span class="note-icon">日本</span>
+            <strong>Next stop: Japan</strong>
+            <span>One sign at a time.</span>
+          </div>
+          <a class="source-link" href="https://elaws.e-gov.go.jp/document?lawid=335M50004002003" target="_blank" rel="noreferrer">Built around Japan’s official sign rules ↗</a>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="mobile-brand"><button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open navigation" aria-controls="main-navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button><span class="brand-mark" aria-hidden="true">道</span><strong>roadlingo</strong></div>
+          <div class="topbar-spacer"></div>
+          <div class="stat-pill streak-pill" aria-label="Current streak"><span aria-hidden="true">🔥</span><span id="streak-value">0</span><span class="stat-caption">day streak</span></div>
+          <div class="stat-pill xp-pill" aria-label="Experience points"><span aria-hidden="true">✦</span><span id="xp-value">0</span><span class="stat-caption">XP</span></div>
+          <button class="avatar" id="profile-button" aria-label="Your profile">旅</button>
+        </header>
+
+        <div id="storage-notice" class="storage-notice" role="status" hidden></div>
+        <div id="view-root"></div>
+      </main>
+      <nav class="mobile-nav" aria-label="Main navigation">
+        <a class="mobile-nav-link active" href="#home" data-view="home"><span>⌂</span>Learn</a>
+        <a class="mobile-nav-link" href="#signs" data-view="signs"><span>▦</span>Signs</a>
+        <a class="mobile-nav-link" href="#progress" data-view="progress"><span>◷</span>Progress</a>
+      </nav>
+    </div>
+    <button class="nav-backdrop" id="nav-backdrop" aria-label="Close navigation" hidden></button>
+    <div id="dialog-root"></div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
